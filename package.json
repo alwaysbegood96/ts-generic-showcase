@@ -1,0 +1,21 @@
+{
+    "name": "ts-generics-showcase",
+    "version": "1.0.0",
+    "description": "A showcase of TypeScript generics and type inference in an AWS pricing engine.",
+    "main": "dist/index.js",
+    "scripts": {
+        "build": "tsc",
+        "start": "ts-node src/example.ts"
+    },
+    "keywords": [
+        "typescript",
+        "generics",
+        "inference"
+    ],
+    "author": "Jimmy",
+    "license": "MIT",
+    "devDependencies": {
+        "ts-node": "^10.9.2",
+        "typescript": "^5.3.3"
+    }
+}
